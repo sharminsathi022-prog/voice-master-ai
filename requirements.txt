@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+kokoro
+soundfile
+numpy
+pydantic
+transformers
+torch
